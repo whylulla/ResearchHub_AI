@@ -1,0 +1,8 @@
+frontend/node_modules/
+node_modules/
+backend/venv/
+venv/
+__pycache__/
+.env
+backend/.env
+.DS_Store
